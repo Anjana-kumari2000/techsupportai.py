@@ -1,0 +1,52 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+    - good morning
+    - good evening
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+    - tata
+    - see you later
+
+- intent: wifi_issue
+  examples: |
+    - wifi issue
+    - my wifi is not working
+    - internet problem
+    - router not working
+    - wifi not working
+    - no internet
+    - network issue
+    - internet issue
+
+- intent: slow_computer
+  examples: |
+    - my computer is slow
+    - laptop is slow
+    - PC is hanging
+    - system is slow
+    - computer is lagging
+
+- intent: virus_problem
+  examples: |
+    - my computer has virus
+    - malware detected
+    - computer is infected
+    - virus problem
+    - remove virus
+
+- intent: ask_anything
+  examples: |
+    - what is python
+    - explain AI
+    - how to fix laptop
+    - tell me about computers
+    - what is machine learning

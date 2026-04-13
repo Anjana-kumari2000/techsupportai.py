@@ -1,0 +1,24 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - wifi_issue
+  - slow_computer
+  - virus_problem
+  - ask_tech_question
+
+responses:
+  utter_greet:
+    - text: "Hello! How can I assist you today?"
+  utter_goodbye:
+    - text: "Goodbye! Feel free to ask if you need more help."
+  utter_wifi_issue:
+    - text: "Please restart your router. Unplug for 30 seconds then plug back in."
+  utter_slow_computer:
+    - text: "Try this: 1) Restart computer 2) Close unused apps 3) Run disk cleanup."
+  utter_virus_problem:
+    - text: "Run Windows Defender scan immediately. Also try Malwarebytes."
+
+actions:
+  - action_ai_response
